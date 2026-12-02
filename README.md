@@ -3,7 +3,7 @@
 Software engineer, University of Michigan-Dearborn '26 (B.S. Software Engineering).
 I build and test software, and right now I design evaluation tasks for frontier AI coding agents at Handshake AI.
 
-**Open to:** full-time new-grad roles in full-stack, data engineering, and AI/ML. Remote or Metro Detroit.
+**Open to:** full-time new-grad roles in full-stack and AI/ML. Remote or Metro Detroit.
 
 ## What I work on
 
